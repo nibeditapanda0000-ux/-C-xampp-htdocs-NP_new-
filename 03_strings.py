@@ -1,0 +1,10 @@
+story="Onnce upon a time there was a boy named as nibediit , he is a computer science engineer"
+# print(len(story))
+# print(story.endswith("engir"))
+# print(story.count("n"))
+# print(story.capitalize())
+# print(story.find("Onnce"))
+print(story.count("upon"))
+print(story.find("a"))
+print(story.replace("nibediit","pooja"))
+print(story.replace("boy","girl"))
